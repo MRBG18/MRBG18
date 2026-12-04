@@ -9,9 +9,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3200&pause=1000&color=7DDEC4&center=true&vCenter=true&width=950&lines=Engineer+ORION+X+%E2%80%94+an+end-to-end+AI+assistant;Build+BJEX+%E2%80%94+a+programming+language+from+scratch;ML+%7C+Deep+Learning+%7C+NLP+%7C+GenAI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;From+models+and+algorithms+to+production+systems;AI%2FML+Engineer+%7C+Software+Engineer+%7C+AI+Systems+Engineer;Build+curiously.+Engineer+deeply.+Ship+what+matters." alt="Typing SVG" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://camo.githubusercontent.com/2a47fbcdbe3728341576102d52bd57d404ad50658d902aeeb6cb4f1b933fc985/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f76312e59326c6b505463354d4749334e6a457864324a3161335131635442304d476732643270305a33673265544a7059334a33613352716433567a646e453161326c3361335a7262695a6c634431324d56396e61575a7a58334e6c59584a6a61435a6a6444316e2f53576f536b4e36447854737a71494b4571762f67697068792e676966" width="420" alt="animated banner"/>
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MRBG18&label=VISITORS&color=3B82F6&style=for-the-badge&labelColor=0A1117"/>
